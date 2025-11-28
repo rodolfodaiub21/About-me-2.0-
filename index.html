@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rodolfo Daiub | About me</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-logo">
+            <span class="nav-name">Rodolfo Daiub</span>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+
+        <nav>
+            <ul class="nav-links" id="navMenu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section id="hero" class="hero-section">
+        <div class="hero-left">
+            <h1 class="hero-title">
+                Hi, I'm <span class="highlight">Rodolfo Daiub</span>
+            </h1>
+            <p class="hero-subtitle">
+                Computer Engineering Student | Cybersecurity, AI Enthusiast & Software Testing Enthusiast
+            </p>
+
+            <div class="hero-buttons">
+                <a class="btn-primary" href="https://www.linkedin.com/in/rodolfo-daiub-3a2b3928b/" target="_blank">LinkedIn</a>
+                <a class="btn-secondary" href="https://github.com/rodolfodaiub21" target="_blank">GitHub</a>
+
+                <!-- CV BUTTONS -->
+                <a class="btn-primary" href="./assets/CV/CV_ES.pdf" download>CV Spanish</a>
+                <a class="btn-secondary" href="./assets/CV/CV_EN.pdf" download>CV English</a>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <img src="./assets/profile.jpeg" alt="Profile photo" class="hero-photo">
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+        <h2 class="section-title">About me</h2>
+        <p class="about-text">
+            I am a Computer Engineering student passionate about cybersecurity, machine learning, 
+            software development, software testing, and solving real-world problems. I enjoy creating 
+            projects that combine technology with real impact, from distributed systems to AI applied to security.
+        </p>
+
+        <p class="about-text">
+            I am currently finishing my studies in Taiwan and I would love to start my professional 
+            career here. My dream job would be in software testing, cybersecurity, or developing solutions using Solidity.
+        </p>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">Python</div>
+            <div class="skill-card">HTML / CSS / JavaScript</div>
+            <div class="skill-card">Bash</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">Django</div>
+            <div class="skill-card">Linux & Windows troubleshooting</div>
+            <div class="skill-card">Sockets & Networks</div>
+            <div class="skill-card">Solidity</div>
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Projects</h2>
+
+        <p class="about-text" style="text-align:center; max-width:800px; margin:auto; margin-bottom:40px;">
+            My projects are mainly focused on automations, integrations, and application development.
+            I am currently working on my final career project, which involves LLM development and network systems. 
+            You can check more of my work on my GitHub:
+            <a href="https://github.com/rodolfodaiub21" target="_blank" style="color:#3B82F6;">github.com/rodolfodaiub21</a>.
+        </p>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Contact</h2>
+
+        <p class="contact-description">
+            If you'd like to get in touch, collaborate on a project, or simply say hi,
+            feel free to send me a message using the form below.
+        </p>
+
+        <div class="contact-card">
+            <form class="contact-form" action="https://formspree.io/f/mjkzkpab" method="POST">
+                <input type="text" name="nombre" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <textarea name="mensaje" placeholder="Your message" required></textarea>
+                <button type="submit" class="btn-primary">Send</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Rodolfo Daiub. All rights reserved.</p>
+    </footer>
+
+
+    <!-- JS -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("navMenu").classList.toggle("show-menu");
+        }
+    </script>
+
+</body>
+</html>
